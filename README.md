@@ -1,6 +1,6 @@
 <div align="center">
   <p align="center">
-    <b>Building performant full-stack web applications, scalable database architectures, and intuitive digital solutions.</b>
+    <b>Building full-stack web applications, scalable database architectures, and intuitive digital solutions.</b>
   </p>
 
   <p align="center">
@@ -19,7 +19,7 @@
 
 ### Summary
 
-A Full-Stack Developer passionate about building web-based systems using modern technologies. I use AI tools to speed up development, write clean code, and build practical apps that solve real problems.
+A Full-Stack Developer passionate about building web-based systems using modern technologies. I use AI tools to speed up development and build practical apps that solve real problems.
 
 
 
